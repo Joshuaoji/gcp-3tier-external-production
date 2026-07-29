@@ -1,0 +1,6 @@
+# Copy to terraform.tfvars and fill in values before applying.
+# Do not commit terraform.tfvars (ignored by .gitignore).
+
+project_id  = "your-gcp-project-id"
+domain_name = "app.example.com"
+region      = "us-central1"
